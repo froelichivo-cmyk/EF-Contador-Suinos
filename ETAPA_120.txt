@@ -1,0 +1,6 @@
+EF SOLUÇÕES — ETAPA 120
+
+Implementado: prévia real da câmera traseira via CameraX e solicitação de permissão em tempo de execução.
+Não implementado: inferência YOLO, tracking, linha virtual, reversão de contagem, persistência operacional e modo comercial.
+
+APK ainda precisa ser compilado em ambiente Android/Gradle (GitHub Actions).
